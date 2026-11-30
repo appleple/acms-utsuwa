@@ -28,9 +28,9 @@
     "dom-content-loaded": "^1.0.2"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.2",
+    "@babel/core": "^8.1.3",
     "@babel/preset-env": "^8.0.7",
-    "@ablogcms/acms.css": "^3.2.40",
+    "@ablogcms/acms.css": "^3.2.41",
     "@eslint/js": "^10.0.1",
     "autoprefixer": "^10.7.0",
     "babel-loader": "^10.1.1",
@@ -45,9 +45,9 @@
     "globals": "^17.14.0",
     "mini-css-extract-plugin": "^2.10.2",
     "postcss": "^8.5.33",
-    "postcss-loader": "^8.2.1",
+    "postcss-loader": "^8.2.2",
     "sass": "^1.108.2",
-    "sass-loader": "^17.1.0",
+    "sass-loader": "^17.1.1",
     "stylelint": "^17.16.0",
     "stylelint-config-recess-order": "^7.10.1",
     "stylelint-config-standard-scss": "^17.0.0",
