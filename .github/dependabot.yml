@@ -31,6 +31,12 @@ updates:
     schedule:
       interval: "weekly"
     groups:
+      # stylelint 本体と共有設定・プラグインは peerDependencies で互いのメジャーバージョンを要求し合い、
+      # 個別のPRでは npm ci が ERESOLVE で失敗するため、major も含めて1つのPRにまとめる。
+      # 複数のグループに一致する依存は先に書いたグループに入るので、npm より前に置く。
+      stylelint:
+        patterns:
+          - "stylelint*"
       npm:
         patterns:
           - "*"
@@ -44,6 +50,10 @@ updates:
     schedule:
       interval: "weekly"
     groups:
+      # /themes/site の stylelint グループと同じ理由
+      stylelint:
+        patterns:
+          - "stylelint*"
       npm:
         patterns:
           - "*"
